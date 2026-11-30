@@ -11,16 +11,195 @@
 
 <body>
 
-<h1 class="text-center mt-5">
-    Mi primera página con Bootstrap
-</h1>
+<!-- Barra de navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            Gestión Académica
+        </a>
+    </div>
+</nav>
 
-<p class="text-center text-primary">
-    Actividad 6 - Interacción Humano Computador
-</p>
+<!-- Contenido principal -->
+<main class="container mt-4">
 
-<!-- Bootstrap JavaScript -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <section class="mb-4">
+        <h1 class="text-primary">
+            Panel de Gestión Académica
+        </h1>
+
+        <p class="text-secondary">
+            Bienvenido al sistema de administración académica.
+        </p>
+    </section>
+
+    <!-- Tarjetas informativas -->
+    <section class="row g-4 mb-4">
+
+        <!-- Tarjeta de estudiantes -->
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-primary">
+                        Estudiantes
+                    </h5>
+                    <p class="card-text display-5 fw-bold">
+                        120
+                    </p>
+                    <p class="text-secondary">
+                        Estudiantes registrados
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta de cursos -->
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-success">
+                        Cursos
+                    </h5>
+                    <p class="card-text display-5 fw-bold">
+                        8
+                    </p>
+                    <p class="text-secondary">
+                        Cursos disponibles
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tarjeta de actividades -->
+        <div class="col-md-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h5 class="card-title text-warning">
+                        Actividades
+                    </h5>
+                    <p class="card-text display-5 fw-bold">
+                        15
+                    </p>
+                    <p class="text-secondary">
+                        Actividades registradas
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Tabla de actividades académicas -->
+    <section class="mb-5">
+
+        <h2 class="mb-3 text-primary">
+            Actividades académicas
+        </h2>
+
+        <div class="table-responsive">
+            <table class="table table-striped table-hover table-bordered">
+
+                <thead class="table-primary">
+                <tr>
+                    <th scope="col">N.º</th>
+                    <th scope="col">Actividad</th>
+                    <th scope="col">Fecha</th>
+                    <th scope="col">Estado</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Registro de estudiantes</td>
+                    <td>28/11/2026</td>
+                    <td>
+                        <span class="badge bg-success">Completada</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Revisión de calificaciones</td>
+                    <td>30/11/2026</td>
+                    <td>
+                        <span class="badge bg-warning text-dark">Pendiente</span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Entrega de proyectos</td>
+                    <td>05/12/2026</td>
+                    <td>
+                        <span class="badge bg-info text-dark">En proceso</span>
+                    </td>
+                </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+    <!-- Formulario de registro -->
+    <section class="mb-5">
+
+        <h2 class="mb-3 text-primary">
+            Registrar nueva actividad
+        </h2>
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+
+                <form>
+
+                    <div class="mb-3">
+                        <label for="actividad" class="form-label">
+                            Nombre de la actividad
+                        </label>
+                        <input
+                                type="text"
+                                class="form-control"
+                                id="actividad"
+                                placeholder="Ingrese el nombre de la actividad"
+                        >
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="fecha" class="form-label">
+                            Fecha de entrega
+                        </label>
+                        <input
+                                type="date"
+                                class="form-control"
+                                id="fecha"
+                        >
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="estado" class="form-label">
+                            Estado de la actividad
+                        </label>
+                        <select class="form-select" id="estado">
+                            <option selected>Seleccione un estado</option>
+                            <option>Completada</option>
+                            <option>Pendiente</option>
+                            <option>En proceso</option>
+                        </select>
+                    </div>
+
+                    <button type="button" class="btn btn-primary">
+                        Registrar actividad
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </section>
+</main>
 
 </body>
+
 </html>
